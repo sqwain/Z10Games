@@ -18,7 +18,7 @@
 | Cyberpunk 2077 | 43 cheats (health, stamina, money, attributes, and more) | [View](https://z10games.com/cyberpunk-2077) |
 | Dynasty Warriors: Origins | 37 cheats (health, musou, weapon proficiency, and more) | [View](https://z10games.com/dynasty-warriors-origins) |
 | Survival Log | 28 cheats (satiety, morale, items, and more) | [View](https://z10games.com/survival-log) |
-| The Blood of Dawnwalker | 32 cheats (health, stamina, resources, and more) | [View](https://z10games.com/the-blood-of-dawnwalker) |
+| The Blood of Dawnwalker | 33 cheats (health, stamina, resources, and more) | [View](https://z10games.com/the-blood-of-dawnwalker) |
 | ELDEN RING | 35 cheats (health, stamina, runes, items, and more) | [View](https://z10games.com/elden-ring) |
 | No Man's Sky | 27 cheats (health, shield, stamina, items, and more) | [View](https://z10games.com/no-mans-sky) |
 | Mortal Shell II | 32 cheats (health, resolve, damage, resources, and more) | [View](https://z10games.com/mortal-shell-2) |
@@ -104,6 +104,14 @@
 | The Legend of Heroes: Trails of Cold Steel IV | 42 cheats (health, EP, CP, damage, sepith, items, and more) | [View](https://z10games.com/the-legend-of-heroes-trails-of-cold-steel-iv) |
 | Dragon Quest Builders 2 | 12 cheats (health, stamina, damage, items, XP, crafting, and more) | [View](https://z10games.com/dragon-quest-builders-2) |
 | Planet Zoo | 6 cheats (money, staff, research, and more) | [View](https://z10games.com/planet-zoo) |
+| Gas Station Simulator | 17 cheats (money, XP, movement, and more) | [View](https://z10games.com/gas-station-simulator) |
+| Fate/Samurai Remnant | 26 cheats (health, damage, items, XP, and more) | [View](https://z10games.com/fate-samurai-remnant) |
+| Two Point Museum | 21 cheats (money, research, staff, and more) | [View](https://z10games.com/two-point-museum) |
+| DRAGON QUEST III HD-2D Remake | 44 cheats (health, MP, damage, money, items, XP, and more) | [View](https://z10games.com/dragon-quest-iii-hd-2d-remake) |
+| DRAGON QUEST X OFFLINE | 27 cheats (health, MP, damage, money, items, XP, and more) | [View](https://z10games.com/dragon-quest-x) |
+| DRAGON QUEST XI S: Echoes of an Elusive Age - Definitive Edition | 23 cheats (health, MP, damage, money, items, XP, and more) | [View](https://z10games.com/dragon-quest-xi-s) |
+| Grand Theft Auto V Enhanced | 17 cheats (health, ammo, damage, money, and more) | [View](https://z10games.com/grand-theft-auto-v-enhanced) |
+| Reap and Rush | 22 cheats (health, damage, money, items, and more) | [View](https://z10games.com/reap-and-rush) |
 
 
 More games are added based on community votes — [vote for the next game](https://z10games.com/#vote).
