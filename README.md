@@ -112,6 +112,8 @@
 | DRAGON QUEST XI S: Echoes of an Elusive Age - Definitive Edition | 23 cheats (health, MP, damage, money, items, XP, and more) | [View](https://z10games.com/dragon-quest-xi-s) |
 | Grand Theft Auto V Enhanced | 17 cheats (health, ammo, damage, money, and more) | [View](https://z10games.com/grand-theft-auto-v-enhanced) |
 | Reap and Rush | 22 cheats (health, damage, money, items, and more) | [View](https://z10games.com/reap-and-rush) |
+| Phantom Blade Zero | 32 cheats (health, Sha-Chi, damage, items, movement, and more) | [View](https://z10games.com/phantom-blade-zero) |
+| ELDEN RING NIGHTREIGN | 26 cheats (health, focus, stamina, damage, runes, and more) | [View](https://z10games.com/elden-ring-nightreign) |
 
 
 More games are added based on community votes — [vote for the next game](https://z10games.com/#vote).
