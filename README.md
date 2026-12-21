@@ -3,13 +3,13 @@
 [![Download for Windows](https://img.shields.io/badge/Download-Z10Games%20for%20Windows-2ea44f?style=for-the-badge)](https://z10games.com/download/setup)
 [![Latest release](https://img.shields.io/github/v/release/sqwain/Z10Games?style=for-the-badge&label=Latest%20release&color=blue)](https://github.com/sqwain/Z10Games/releases/latest)
 
-**Z10Games** is a free, easy-to-use trainer for PC single-player games. 110 games and 3,442 cheats, ready out of the box — download, run your game, and toggle features in one click. No memory scanning, no configuration, no account.
+**Z10Games** is a free, easy-to-use trainer for PC single-player games. 115 games and 3,567 cheats, ready out of the box — download, run your game, and toggle features in one click. No memory scanning, no configuration, no account.
 
 🏠 **Official website:** <https://z10games.com>
 
 ## Supported Games
 
-**110 games / 3,442 cheats.** The full list, with per-game cheat details, is on the official site: **[browse all supported games](https://z10games.com)**.
+**115 games / 3,567 cheats.** The full list, with per-game cheat details, is on the official site: **[browse all supported games](https://z10games.com)**.
 
 The full list of supported games:
 
@@ -53,6 +53,7 @@ The full list of supported games:
 | DEATH STRANDING 2: ON THE BEACH | 36 | [View](https://z10games.com/death-stranding-2-on-the-beach) |
 | FANTASY LIFE i: The Girl Who Steals Time | 36 | [View](https://z10games.com/fantasy-life-i-the-girl-who-steals-time) |
 | Rune Factory: Guardians of Azuma | 36 | [View](https://z10games.com/rune-factory-guardians-of-azuma) |
+| The Outer Worlds 2 | 36 | [View](https://z10games.com/the-outer-worlds-2) |
 | DAVE THE DIVER | 35 | [View](https://z10games.com/dave-the-diver) |
 | ELDEN RING | 35 | [View](https://z10games.com/elden-ring) |
 | Granblue Fantasy: Relink | 35 | [View](https://z10games.com/granblue-fantasy-relink) |
@@ -63,6 +64,7 @@ The full list of supported games:
 | Dying Light 2 Stay Human: Reloaded Edition | 33 | [View](https://z10games.com/dying-light-2-stay-human) |
 | Hogwarts Legacy | 33 | [View](https://z10games.com/hogwarts-legacy) |
 | The Blood of Dawnwalker | 33 | [View](https://z10games.com/the-blood-of-dawnwalker) |
+| Warhammer 40,000: Dawn of War IV | 33 | [View](https://z10games.com/warhammer-40000-dawn-of-war-iv) |
 | Mortal Shell II | 32 | [View](https://z10games.com/mortal-shell-2) |
 | Phantom Blade Zero | 32 | [View](https://z10games.com/phantom-blade-zero) |
 | Dream Rivakes | 31 | [View](https://z10games.com/dream-rivakes) |
@@ -90,6 +92,7 @@ The full list of supported games:
 | Last Epoch | 25 | [View](https://z10games.com/last-epoch) |
 | Wuchang: Fallen Feathers | 25 | [View](https://z10games.com/wuchang-fallen-feathers) |
 | The Alters | 24 | [View](https://z10games.com/the-alters) |
+| DOOM: The Dark Ages | 23 | [View](https://z10games.com/doom-the-dark-ages) |
 | DRAGON QUEST XI S: Echoes of an Elusive Age - Definitive Edition | 23 | [View](https://z10games.com/dragon-quest-xi-s) |
 | Titan Quest II | 23 | [View](https://z10games.com/titan-quest-ii) |
 | CONTROL Resonant | 22 | [View](https://z10games.com/control-resonant) |
@@ -109,7 +112,9 @@ The full list of supported games:
 | FATAL FRAME II: Crimson Butterfly REMAKE | 17 | [View](https://z10games.com/fatal-frame-ii-crimson-butterfly-remake) |
 | Gas Station Simulator | 17 | [View](https://z10games.com/gas-station-simulator) |
 | Grand Theft Auto V Enhanced | 17 | [View](https://z10games.com/grand-theft-auto-v-enhanced) |
+| Hollow Knight: Silksong | 17 | [View](https://z10games.com/hollow-knight-silksong) |
 | Persona 5 Strikers | 16 | [View](https://z10games.com/persona-5-strikers) |
+| SILENT HILL: Townfall | 16 | [View](https://z10games.com/silent-hill-townfall) |
 | Baldur's Gate 3 | 15 | [View](https://z10games.com/baldurs-gate-3) |
 | Darkest Dungeon | 14 | [View](https://z10games.com/darkest-dungeon) |
 | Fatal Frame / Project Zero: Mask of the Lunar Eclipse | 14 | [View](https://z10games.com/fatal-frame-mask-of-the-lunar-eclipse) |
@@ -130,7 +135,7 @@ The full list of supported games:
 
 - **Completely free** — no ads, no in-app purchases, no account required
 - **Works out of the box** — no manual memory addresses or injection setup
-- **Broad coverage** — 110 single-player games, including Chinese indie titles rarely covered by other trainers
+- **Broad coverage** — 115 single-player games, including Chinese indie titles rarely covered by other trainers
 - **Kept up to date** — trainers follow game patches
 - **FAQ & help** — [Read the FAQ](https://z10games.com/faq)
 
