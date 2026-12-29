@@ -3,13 +3,13 @@
 [![Download for Windows](https://img.shields.io/badge/Download-Z10Games%20for%20Windows-2ea44f?style=for-the-badge)](https://z10games.com/download/setup)
 [![Latest release](https://img.shields.io/github/v/release/sqwain/Z10Games?style=for-the-badge&label=Latest%20release&color=blue)](https://github.com/sqwain/Z10Games/releases/latest)
 
-**Z10Games** is a free, easy-to-use trainer for PC single-player games. 115 games and 3,567 cheats, ready out of the box — download, run your game, and toggle features in one click. No memory scanning, no configuration, no account.
+**Z10Games** is a free, easy-to-use trainer for PC single-player games. 118 games and 3,635 cheats, ready out of the box — download, run your game, and toggle features in one click. No memory scanning, no configuration, no account.
 
 🏠 **Official website:** <https://z10games.com>
 
 ## Supported Games
 
-**115 games / 3,567 cheats.** The full list, with per-game cheat details, is on the official site: **[browse all supported games](https://z10games.com)**.
+**118 games / 3,635 cheats.** The full list, with per-game cheat details, is on the official site: **[browse all supported games](https://z10games.com)**.
 
 The full list of supported games:
 
@@ -80,6 +80,7 @@ The full list of supported games:
 | DRAGON QUEST X OFFLINE | 27 | [View](https://z10games.com/dragon-quest-x) |
 | No Man's Sky | 27 | [View](https://z10games.com/no-mans-sky) |
 | PRAGMATA | 27 | [View](https://z10games.com/pragmata) |
+| Probably Stolen | 27 | [View](https://z10games.com/game.html?id=116) |
 | Shape of Dreams | 27 | [View](https://z10games.com/shape-of-dreams) |
 | The Adventures of Elliot: The Millennium Tales | 27 | [View](https://z10games.com/the-adventures-of-elliot-the-millennium-tales) |
 | DEATH STRANDING DIRECTOR'S CUT | 26 | [View](https://z10games.com/death-stranding-directors-cut) |
@@ -100,7 +101,9 @@ The full list of supported games:
 | Reap and Rush | 22 | [View](https://z10games.com/reap-and-rush) |
 | Sins of a Solar Empire II | 21 | [View](https://z10games.com/sins-of-a-solar-empire-ii) |
 | Two Point Museum | 21 | [View](https://z10games.com/two-point-museum) |
+| Valheim | 21 | [View](https://z10games.com/game.html?id=118) |
 | Manor Lords | 20 | [View](https://z10games.com/manor-lords) |
+| Slay the Spire 2 | 20 | [View](https://z10games.com/game.html?id=117) |
 | The Witcher 3: Wild Hunt | 20 | [View](https://z10games.com/the-witcher-3-wild-hunt) |
 | Daxia Rhapsody | 19 | [View](https://z10games.com/daxia-rhapsody) |
 | Into the Dead: Our Darkest Days | 19 | [View](https://z10games.com/into-the-dead-our-darkest-days) |
@@ -135,7 +138,7 @@ The full list of supported games:
 
 - **Completely free** — no ads, no in-app purchases, no account required
 - **Works out of the box** — no manual memory addresses or injection setup
-- **Broad coverage** — 115 single-player games, including Chinese indie titles rarely covered by other trainers
+- **Broad coverage** — 118 single-player games, including Chinese indie titles rarely covered by other trainers
 - **Kept up to date** — trainers follow game patches
 - **FAQ & help** — [Read the FAQ](https://z10games.com/faq)
 
