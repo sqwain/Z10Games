@@ -3,13 +3,13 @@
 [![Download for Windows](https://img.shields.io/badge/Download-Z10Games%20for%20Windows-2ea44f?style=for-the-badge)](https://z10games.com/download/setup)
 [![Latest release](https://img.shields.io/github/v/release/sqwain/Z10Games?style=for-the-badge&label=Latest%20release&color=blue)](https://github.com/sqwain/Z10Games/releases/latest)
 
-**Z10Games** is a free, easy-to-use trainer for PC single-player games. 118 games and 3,635 cheats, ready out of the box — download, run your game, and toggle features in one click. No memory scanning, no configuration, no account.
+**Z10Games** is a free, easy-to-use trainer for PC single-player games. 126 games and 3,745 cheats, ready out of the box — download, run your game, and toggle features in one click. No memory scanning, no configuration, no account.
 
 🏠 **Official website:** <https://z10games.com>
 
 ## Supported Games
 
-**118 games / 3,635 cheats.** The full list, with per-game cheat details, is on the official site: **[browse all supported games](https://z10games.com)**.
+**126 games / 3,745 cheats.** The full list, with per-game cheat details, is on the official site: **[browse all supported games](https://z10games.com)**.
 
 The full list of supported games:
 
@@ -95,6 +95,7 @@ The full list of supported games:
 | The Alters | 24 | [View](https://z10games.com/the-alters) |
 | DOOM: The Dark Ages | 23 | [View](https://z10games.com/doom-the-dark-ages) |
 | DRAGON QUEST XI S: Echoes of an Elusive Age - Definitive Edition | 23 | [View](https://z10games.com/dragon-quest-xi-s) |
+| Enshrouded | 23 | [View](https://z10games.com/game.html?id=119) |
 | Titan Quest II | 23 | [View](https://z10games.com/titan-quest-ii) |
 | CONTROL Resonant | 22 | [View](https://z10games.com/control-resonant) |
 | Fallout 4 | 22 | [View](https://z10games.com/fallout-4) |
@@ -102,6 +103,7 @@ The full list of supported games:
 | Sins of a Solar Empire II | 21 | [View](https://z10games.com/sins-of-a-solar-empire-ii) |
 | Two Point Museum | 21 | [View](https://z10games.com/two-point-museum) |
 | Valheim | 21 | [View](https://z10games.com/game.html?id=118) |
+| Everspace 2 | 20 | [View](https://z10games.com/game.html?id=122) |
 | Manor Lords | 20 | [View](https://z10games.com/manor-lords) |
 | Slay the Spire 2 | 20 | [View](https://z10games.com/game.html?id=117) |
 | The Witcher 3: Wild Hunt | 20 | [View](https://z10games.com/the-witcher-3-wild-hunt) |
@@ -119,26 +121,32 @@ The full list of supported games:
 | Persona 5 Strikers | 16 | [View](https://z10games.com/persona-5-strikers) |
 | SILENT HILL: Townfall | 16 | [View](https://z10games.com/silent-hill-townfall) |
 | Baldur's Gate 3 | 15 | [View](https://z10games.com/baldurs-gate-3) |
+| Subnautica | 15 | [View](https://z10games.com/game.html?id=125) |
 | Darkest Dungeon | 14 | [View](https://z10games.com/darkest-dungeon) |
 | Fatal Frame / Project Zero: Mask of the Lunar Eclipse | 14 | [View](https://z10games.com/fatal-frame-mask-of-the-lunar-eclipse) |
 | 007 First Light | 13 | [View](https://z10games.com/007-first-light) |
+| Drunken Goddess Reflux | 13 | [View](https://z10games.com/game.html?id=120) |
 | Fatal Frame / Project Zero: Maiden of Black Water | 13 | [View](https://z10games.com/fatal-frame-maiden-of-black-water) |
 | Persona 4 Golden | 13 | [View](https://z10games.com/persona-4-golden) |
 | Ved: Recure | 13 | [View](https://z10games.com/ved-recure) |
 | Captain Tsubasa: Rise of New Champions | 12 | [View](https://z10games.com/captain-tsubasa-rise-of-new-champions) |
+| Crimson Desert Enhanced | 12 | [View](https://z10games.com/game.html?id=124) |
 | Dragon Quest Builders 2 | 12 | [View](https://z10games.com/dragon-quest-builders-2) |
+| Mount & Blade II: Bannerlord | 12 | [View](https://z10games.com/game.html?id=123) |
 | Terraria | 12 | [View](https://z10games.com/terraria) |
 | Double Dragon Gaiden: Rise of the Dragons | 10 | [View](https://z10games.com/double-dragon-gaiden-rise-of-the-dragons) |
+| Left 4 Dead 2 | 9 | [View](https://z10games.com/game.html?id=126) |
 | Streets of Rage 4 | 9 | [View](https://z10games.com/streets-of-rage-4) |
 | Supermarket Simulator | 9 | [View](https://z10games.com/supermarket-simulator) |
 | World War Z: Aftermath | 8 | [View](https://z10games.com/world-war-z-aftermath) |
+| Cities: Skylines II | 6 | [View](https://z10games.com/game.html?id=121) |
 | Planet Zoo | 6 | [View](https://z10games.com/planet-zoo) |
 
 ## Why Z10Games
 
 - **Completely free** — no ads, no in-app purchases, no account required
 - **Works out of the box** — no manual memory addresses or injection setup
-- **Broad coverage** — 118 single-player games, including Chinese indie titles rarely covered by other trainers
+- **Broad coverage** — 126 single-player games, including Chinese indie titles rarely covered by other trainers
 - **Kept up to date** — trainers follow game patches
 - **FAQ & help** — [Read the FAQ](https://z10games.com/faq)
 
